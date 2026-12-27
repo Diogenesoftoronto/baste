@@ -828,5 +828,19 @@
   "Studio guide — leaves the Studio": "Guide du Studio — quitter le Studio",
   "Workroom": "Atelier",
   "Workroom — account and settings": "Atelier — compte et paramètres",
-  "Sample": "Échantillon"
+  "Sample": "Échantillon",
+  "How their world moves": "Comment leur monde bouge",
+  "Drives layered edits, parallax loops and video loops. Leave it as it is to follow the motion style above.": "Guide les montages en couches, les boucles parallaxe et les boucles vidéo. Laissez tel quel pour suivre le style de mouvement ci-dessus.",
+  "What moves": "Ce qui bouge",
+  "spores drifting, neon flickering on": "spores qui dérivent, néon qui vacille",
+  "Loops and end frames show these at their height.": "Les boucles et images finales les montrent à leur apogée.",
+  "Subjects to cut out": "Sujets à détourer",
+  "lantern, fern, mannequin": "lanterne, fougère, mannequin",
+  "Things that can stand apart as a front layer.": "Éléments qui peuvent se détacher au premier plan.",
+  "Motion they can't stand": "Mouvements qu’ils ne supportent pas",
+  "fast cuts, shaky camera": "coupes rapides, caméra tremblante",
+  "Loop length · seconds": "Durée de boucle · secondes",
+  "From the motion style": "Selon le style de mouvement",
+  "Hosted generation covers images and judging, plus editing, segmentation and animation when the account provider enables them. A full kit still needs SVG services. If a service is unavailable, you can still draft prompts and continue refining your persona.": "La génération hébergée couvre les images et leur évaluation. Un kit complet nécessite aussi des services SVG et vidéo. Si un service est indisponible, vous pouvez préparer les prompts et affiner votre persona.",
+  "Iterations, Batch size and Per purpose determine how many candidates and final outputs the run explores. Maximum spend for this run is a USD ceiling, initially $1. The live plan counts image and judging requests, plus selected edits, segmentation attempts and animation jobs, before enabling a paid run.": "Iterations, Batch size et Per purpose déterminent les candidats explorés et les sorties finales. Maximum spend for this run est un plafond en dollars américains, initialement de 1 $. Le plan compte les requêtes d’images et d’évaluation avant d’autoriser une génération payante."
 }

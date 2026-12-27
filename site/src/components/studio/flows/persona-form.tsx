@@ -265,26 +265,26 @@ export const PersonaForm = component$(() => {
       </section>
 
       <section class={panel} aria-labelledby="pf-motion">
-        <h2 id="pf-motion" class={panelTitle}>How their world moves</h2>
-        <p class={hint}>Drives layered edits, parallax loops and video loops. Leave it as it is to follow the motion style above.</p>
+        <h2 id="pf-motion" class={panelTitle}>{text(locale.value, "How their world moves")}</h2>
+        <p class={hint}>{text(locale.value, "Drives layered edits, parallax loops and video loops. Leave it as it is to follow the motion style above.")}</p>
         <div class={css({ display: "grid", gridTemplateColumns: { base: "minmax(0, 1fr)", md: "1fr 1fr" }, gap: 4, mt: 4 })}>
           <div>
-            <label class={fieldLabel} for="pf-motifs">What moves</label>
-            <input id="pf-motifs" class={input} placeholder="spores drifting, neon flickering on" value={f.motion.motifs} onInput$={(_, el) => (f.motion.motifs = el.value)} />
-            <p class={hint}>Loops and end frames show these at their height.</p>
+            <label class={fieldLabel} for="pf-motifs">{text(locale.value, "What moves")}</label>
+            <input id="pf-motifs" class={input} placeholder={text(locale.value, "spores drifting, neon flickering on")} value={f.motion.motifs} onInput$={(_, el) => (f.motion.motifs = el.value)} />
+            <p class={hint}>{text(locale.value, "Loops and end frames show these at their height.")}</p>
           </div>
           <div>
-            <label class={fieldLabel} for="pf-subjects">Subjects to cut out</label>
-            <input id="pf-subjects" class={input} placeholder="lantern, fern, mannequin" value={f.motion.subjects} onInput$={(_, el) => (f.motion.subjects = el.value)} />
-            <p class={hint}>Things that can stand apart as a front layer.</p>
+            <label class={fieldLabel} for="pf-subjects">{text(locale.value, "Subjects to cut out")}</label>
+            <input id="pf-subjects" class={input} placeholder={text(locale.value, "lantern, fern, mannequin")} value={f.motion.subjects} onInput$={(_, el) => (f.motion.subjects = el.value)} />
+            <p class={hint}>{text(locale.value, "Things that can stand apart as a front layer.")}</p>
           </div>
           <div>
-            <label class={fieldLabel} for="pf-avoid">Motion they can't stand</label>
-            <input id="pf-avoid" class={input} placeholder="fast cuts, shaky camera" value={f.motion.avoid} onInput$={(_, el) => (f.motion.avoid = el.value)} />
+            <label class={fieldLabel} for="pf-avoid">{text(locale.value, "Motion they can't stand")}</label>
+            <input id="pf-avoid" class={input} placeholder={text(locale.value, "fast cuts, shaky camera")} value={f.motion.avoid} onInput$={(_, el) => (f.motion.avoid = el.value)} />
           </div>
           <div>
-            <label class={fieldLabel} for="pf-loop">Loop length · seconds</label>
-            <input id="pf-loop" class={input} type="number" inputMode="numeric" min="2" max="12" step="1" placeholder="From the motion style" value={f.motion.loopSeconds} onInput$={(_, el) => (f.motion.loopSeconds = el.value)} />
+            <label class={fieldLabel} for="pf-loop">{text(locale.value, "Loop length · seconds")}</label>
+            <input id="pf-loop" class={input} type="number" inputMode="numeric" min="2" max="12" step="1" placeholder={text(locale.value, "From the motion style")} value={f.motion.loopSeconds} onInput$={(_, el) => (f.motion.loopSeconds = el.value)} />
           </div>
         </div>
         <div class={css({ display: "grid", gridTemplateColumns: { base: "minmax(0, 1fr)", md: "repeat(3, 1fr)" }, gap: 5, mt: 5 })}>
