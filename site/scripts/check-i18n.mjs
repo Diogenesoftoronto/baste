@@ -3,6 +3,11 @@ import { readFile, access } from 'node:fs/promises';
 import ts from 'typescript';
 import { parse } from '@generaltranslation/icu';
 const root = new URL('../src/', import.meta.url);
+const mediaManifest = JSON.parse(await readFile(new URL('../../media.manifest.json', root), 'utf8')).files ?? {};
+const hasMedia = async rel => {
+  if (mediaManifest[`site/${rel}`]) return;
+  await access(new URL(`../${rel}`, root));
+};
 const load = async locale => JSON.parse(await readFile(new URL(`i18n/messages/${locale}.json`, root), 'utf8'));
 const en = await load('en'), fr = await load('fr');
 assert.deepEqual(Object.keys(fr).sort(), Object.keys(en).sort(), 'EN/FR catalog keys differ');
@@ -61,14 +66,14 @@ for (const chapter of chapters) {
   const frenchChapter = frenchChapters.find(c => c.id === chapter.id);
   assert.equal(frenchChapter.paragraphs.length, chapter.paragraphs.length, `EN/FR guide paragraph count differs: ${chapter.id}`);
   if (clipScreens[chapter.id]) {
-    for (const ext of ['mp4','webp']) await access(new URL(`../public/media/tour/clips/${clipScreens[chapter.id]}.${ext}`, root));
+    for (const ext of ['mp4','webp']) await hasMedia(`public/media/tour/clips/${clipScreens[chapter.id]}.${ext}`);
   } else if (currentScreens[chapter.id]) {
-    await access(new URL(`../public/media/studio-guide/current/${currentScreens[chapter.id]}.png`, root));
+    await hasMedia(`public/media/studio-guide/current/${currentScreens[chapter.id]}.png`);
   } else if (chapter.screen && chapter.screen !== 'docs') {
-    for (const locale of ['en','fr']) await access(new URL(`../public/media/studio-guide/${locale}/${chapter.screen}.webp`, root));
+    for (const locale of ['en','fr']) await hasMedia(`public/media/studio-guide/${locale}/${chapter.screen}.webp`);
   }
 }
-for (const locale of ['en','fr']) for (const file of [`walkthrough-${locale}.mp4`, `poster-${locale}.webp`, `captions-${locale}.vtt`, `guide-${locale}.pdf`]) await access(new URL(`../public/media/studio-guide/${file}`, root));
+for (const locale of ['en','fr']) for (const file of [`walkthrough-${locale}.mp4`, `poster-${locale}.webp`, `captions-${locale}.vtt`, `guide-${locale}.pdf`]) await hasMedia(`public/media/studio-guide/${file}`);
 const transcript = JSON.parse(await readFile(new URL('components/docs/walkthrough.json', root), 'utf8'));
 assert.equal(transcript.length, 6, 'Narrated transcript chapters changed');
 for (const part of transcript) for (const message of [part.title, part.paragraph]) assert.ok(en[message] && fr[message], `Unregistered spoken transcript: ${message}`);

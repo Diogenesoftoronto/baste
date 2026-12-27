@@ -828,5 +828,19 @@
   "Studio guide — leaves the Studio": "Studio guide — leaves the Studio",
   "Workroom": "Workroom",
   "Workroom — account and settings": "Workroom — account and settings",
-  "Sample": "Sample"
+  "Sample": "Sample",
+  "How their world moves": "How their world moves",
+  "Drives layered edits, parallax loops and video loops. Leave it as it is to follow the motion style above.": "Drives layered edits, parallax loops and video loops. Leave it as it is to follow the motion style above.",
+  "What moves": "What moves",
+  "spores drifting, neon flickering on": "spores drifting, neon flickering on",
+  "Loops and end frames show these at their height.": "Loops and end frames show these at their height.",
+  "Subjects to cut out": "Subjects to cut out",
+  "lantern, fern, mannequin": "lantern, fern, mannequin",
+  "Things that can stand apart as a front layer.": "Things that can stand apart as a front layer.",
+  "Motion they can't stand": "Motion they can't stand",
+  "fast cuts, shaky camera": "fast cuts, shaky camera",
+  "Loop length · seconds": "Loop length · seconds",
+  "From the motion style": "From the motion style",
+  "Hosted generation covers images and judging, plus editing, segmentation and animation when the account provider enables them. A full kit still needs SVG services. If a service is unavailable, you can still draft prompts and continue refining your persona.": "Hosted generation covers images and judging, plus editing, segmentation and animation when the account provider enables them. A full kit still needs SVG services. If a service is unavailable, you can still draft prompts and continue refining your persona.",
+  "Iterations, Batch size and Per purpose determine how many candidates and final outputs the run explores. Maximum spend for this run is a USD ceiling, initially $1. The live plan counts image and judging requests, plus selected edits, segmentation attempts and animation jobs, before enabling a paid run.": "Iterations, Batch size and Per purpose determine how many candidates and final outputs the run explores. Maximum spend for this run is a USD ceiling, initially $1. The live plan counts image and judging requests, plus selected edits, segmentation attempts and animation jobs, before enabling a paid run."
 }
